@@ -1154,4 +1154,10 @@
   >
     {$_('results.footerApiRef')}
   </a>
+  <span class="footer-legal">
+    <a href="https://rstockm.github.io/impressum/" target="_blank" rel="noreferrer">Impressum</a>
+    <a href="https://rstockm.github.io/impressum/#datenschutz" target="_blank" rel="noreferrer"
+      >Datenschutz</a
+    >
+  </span>
 </footer>

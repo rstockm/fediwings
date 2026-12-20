@@ -1056,6 +1056,11 @@ footer {
   display: none;
 }
 
+.footer-legal {
+  display: inline-flex;
+  gap: 16px;
+}
+
 .account-origin {
   position: absolute;
   top: 0;
@@ -4245,6 +4250,17 @@ footer {
   main,
   footer {
     width: min(100% - 28px, 1440px);
+  }
+
+  footer {
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    min-height: 0;
+    padding-block: 16px;
+  }
+
+  .footer-legal {
+    gap: 12px;
   }
 
   .footer-fedisuite-long {
